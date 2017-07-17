@@ -1,3 +1,5 @@
+![Bat Poles logo](http://imgur.com/a/HYkmS)
+
 Welcome to the wiki for "To the Bat Poles!!
 
 # Curse Forge Description
