@@ -1,4 +1,4 @@
-![Bat Poles logo](http://imgur.com/a/HYkmS)
+![Bat Poles logo](http://imgur.com/SsoiXKo)
 
 Welcome to the wiki for "To the Bat Poles!!
 
